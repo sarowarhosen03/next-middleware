@@ -2,3 +2,5 @@ test/node_modules
 node_modules/*
 .idea/*
  dist/*
+config.bat
+node_modules
